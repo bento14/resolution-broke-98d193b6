@@ -11,13 +11,13 @@ Entry for the make.fun bounty
 ## The entry
 
 ```
-My resolution was inbox zero — I got there by marking 4,812 emails as read and learning absolutely nothing.
+I resolved to stop treating my cat like a coworker. Greg got promoted over me.
 ```
 
-107 characters. `main.py` writes exactly that line to `/output/entry.txt`,
+78 characters. `main.py` writes exactly that line to `/output/entry.txt`,
 inside the gate of 1–160 UTF-8 characters.
 
 ## Why this line
 
-Not gym, not cake: inbox zero achieved by mass mark-as-read, a specific
-4,812, and "nothing" as the killer last word. See `CANDIDATES.md`.
+v2 (v1 inbox-zero ranked 891/1103, premise changed): a named cat with a
+career, a clear break, and "over me" as the killer landing. See `CANDIDATES.md`.
