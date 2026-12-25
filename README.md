@@ -11,13 +11,15 @@ Entry for the make.fun bounty
 ## The entry
 
 ```
-I resolved to stop treating my cat like a coworker. Greg got promoted over me.
+I resolved to stop checking my ex's profile. Her dog got a birthday card; I got blocked by a poodle.
 ```
 
-78 characters. `main.py` writes exactly that line to `/output/entry.txt`,
+100 characters. `main.py` writes exactly that line to `/output/entry.txt`,
 inside the gate of 1–160 UTF-8 characters.
 
 ## Why this line
 
-v2 (v1 inbox-zero ranked 891/1103, premise changed): a named cat with a
-career, a clear break, and "over me" as the killer landing. See `CANDIDATES.md`.
+v3 (v2 cat-coworker fell 88/2056 → 193/2390: break only implied, laugh
+needed inference, relatability narrow): an explicit confessed break
+escalated to an absurd consequence, killer last word "poodle".
+See `CANDIDATES.md` for the 30 candidates and sliced head-to-head gate.
