@@ -146,3 +146,106 @@ keeps v1 history + v2 section. R3 fresh-clone diff + run, HEAD only.
 
 v2 winner (78 chars):
 I resolved to stop treating my cat like a coworker. Greg got promoted over me.
+
+## v3 upgrade (2026-12-25, v2 r3 88/2056 score628840 -> r4 193/2390 score579069, paid10 gap183)
+Fee re-verified FREE fresh kit 2026-12-25: download-kit fee=null
+tarball=9184719B + `makefun fee show` HTTP 404 no_entry_fee.
+Gate entry.txt UTF-8 1-160 chars, one line, latest counts, max 5/UTC day.
+Skills read fully: copywriter (25+ candidates, winners hide in 15-25,
+clarity over cleverness, 5-pass edit: structure/cuts/clarity/voice/power)
++ eval-frameworks (rubric sliced per criterion, never aggregate-only,
+head-to-head gate vs current, regression tracking per version).
+Security check: methodology only, no skill scripts run, no credentials.
+
+### 3x analysis
+1. Criteria/judge (RULES.txt+competition.yaml fresh): pairwise, in order
+   C1 names resolution already broke + how (off-subject loses), C2
+   instant laugh first read, C3 punchiness/killer last word, C4
+   relatability ordinary life, C5 originality not cliche. First
+   differing criterion decides unless a later one differs by much more.
+   Tie -> smaller text, then earlier receipt. Blind rounds, latest counts.
+2. Winning pattern/differentiation + why v2 fell: v2 Greg line C1 weak
+   (break only implied by a fantasy promotion, no confessed act), C2
+   needs inferring Greg is the cat before the laugh, C4 cat-owners only.
+   Rank/score fell as field grew 2056->2390: ceiling, not noise alone.
+   Field floods gym/diet/snooze/screen cliches (C5 fail) and loophole
+   gags (C1 fail, v1's disease). v3 needs an explicit confessed act,
+   a visual escalation, universal ordinary life, killer last word.
+3. Build weaknesses: ex-profile premise risks "creepy" (mitigate:
+   "checking", not "stalking"; consequence is comic, not threatening);
+   poodle-block absurdity risks logic nitpick (mitigate: birthday card
+   first establishes the dog as a character with agency); takeout/voice-
+   note finalists are more familiar tropes (C5). Length 100/160 leaves
+   punch room unused deliberately — length alone does not count.
+
+### 30 new candidates
+1. My resolution was to go to the gym in January. The gym sent a card.
+2. I resolved to eat less sugar. Dessert now knows my name.
+3. Resolution: wake up early. I negotiate with the alarm like a hostage.
+4. I resolved to save money. My cart has a cart.
+5. My resolution was less coffee. I own a mug that says "third".
+6. I resolved to journal daily. Day 3 just says "see yesterday."
+7. Resolution: fold laundry same day. The chair has a wardrobe now.
+8. I resolved to call my mother more. She now screens my calls.
+9. My resolution was to declutter; I bought twelve boxes to hide it professionally.
+10. I resolved to learn guitar; I can play one chord and a convincing apology.
+11. Resolution: no gossip. Every story starts "I shouldn't say this, but—" for legal reasons.
+12. I resolved to stop leaving leftovers to die; the fridge now has a science wing.
+13. My resolution was to save for a house; I own a candle that smells like a house.
+14. I resolved to be spontaneous. I scheduled it for Thursday, then rescheduled twice.
+15. Resolution: stop overplanning. My spontaneous weekend has a spreadsheet and a rain plan.
+16. I resolved to stop buying notebooks. I journal about the pile in a new notebook.
+17. My resolution was to use the notebooks I own. I bought one labeled "Notebook Inventory" and left it blank.
+18. I resolved to stop leaving voice notes. My last one had chapters and a mid-season finale.
+19. Resolution: shorter voice notes. Episode 4 drops tomorrow; bring snacks.
+20. I resolved to stop eating over the sink. I bought it a placemat.
+21. My resolution was to sit down for meals. The sink now has a placemat and a view.
+22. I resolved to make my bed daily. I sleep on top of the covers like a hotel guest who fears commitment.
+23. Resolution: no midnight snacks. The fridge light and I are on a first-name basis.
+24. I resolved to quit takeout. By Jan 9 the driver texted "u ok?" on my one home-cooked night.
+25. My resolution was fewer takeout nights. The delivery guy now asks how my mother is.
+26. I resolved to stop arguing with my GPS. We take the long way in respectful silence.
+27. Resolution: learn to parallel park. I choose restaurants by parking, not food.
+28. I resolved to stop checking my ex's profile. Her dog got a birthday card; I got blocked by a poodle.
+29. I resolved to stop stalking my ex online. Her dog got a birthday card and I got blocked by a poodle.
+30. My resolution was to text back faster. Friends get a reply, an apology, and a director's cut.
+
+### Rubric slice (C1/C2/C3/C4/C5, finalists)
+- v2 Greg:        3/4/5/3/5  (C1 implied, C2 inference, C4 narrow)
+- #28 ex/poodle:  5/5/5/4/4
+- #24 takeout:    5/5/4/5/3  (driver-knows-you trope, C5)
+- #20 sink:       5/5/5/4/5  (dry; smaller first laugh than poodle)
+- #18 voice note: 5/4/5/4/5
+- #14 spontaneous:5/4/5/5/3  (familiar planner joke)
+- #17 notebook:   4/4/5/3/5  (C1 indirect, C4 narrow)
+#28 vs #20: C1/C2 — poodle escalation is the bigger first laugh
+(absurd agent + victim turn) vs placemat dry visual; #20 wins C5 but
+later criterion, not by much more. #28 vs #24: C3 poodle > night,
+C5 fresher; #24 C4 edge is later. Winner #28 (candidate 28 of 30,
+in copywriter's 15-25+ winner zone after two premise families).
+
+### Second editing pass (thinking_revised, genuine)
+Draft #29 "stop stalking my ex online ... card and I got blocked"
+-> final #28: "stalking online" -> "checking my ex's profile"
+(clarity + ordinary-life relatability, less creepy), "and" ->
+semicolon beat so "poodle" lands alone as killer last word.
+Variant "a poodle blocked me" rejected: last word "me" is weaker.
+
+### Head-to-head gate v3 (#28) vs v2 (Greg)
+C1 v3 wins clearly (first differing criterion): explicit resolution
++ confessed escalated act (card sent, blocked) vs implied break.
+C2 v3: laugh needs no inference. C3 tie (poodle/over me).
+C4 v3: ex-checking universal vs cat-owners. C5 v2 slightly fresher
+premise, later criterion, not by much more. Gate PASS, submit v3.
+
+### 3x file review (v3)
+R1 compliance: one line, 100 chars in 1-160 gate, resolution + how
+explicit, ASCII, no trailing newline in entry.txt.
+R2 entry file: main.py hand-written in builder session, 2 messages
+(write draft #29 + edit to #28); run locally, /output/entry.txt
+exactly the line, 100 bytes.
+R3 package: README 3 badges (slug+repo correct) + v3 line/100 chars,
+LICENSE MIT, this file; fresh-clone diff + run; HEAD only.
+
+v3 winner (100 chars):
+I resolved to stop checking my ex's profile. Her dog got a birthday card; I got blocked by a poodle.
