@@ -11,15 +11,16 @@ Entry for the make.fun bounty
 ## The entry
 
 ```
-I resolved to stop checking my ex's profile. Her dog got a birthday card; I got blocked by a poodle.
+I resolved to fold laundry the same day. The chair got tenure; I got the floor.
 ```
 
-100 characters. `main.py` writes exactly that line to `/output/entry.txt`,
+79 characters. `main.py` writes exactly that line to `/output/entry.txt`,
 inside the gate of 1–160 UTF-8 characters.
 
 ## Why this line
 
-v3 (v2 cat-coworker fell 88/2056 → 193/2390: break only implied, laugh
-needed inference, relatability narrow): an explicit confessed break
-escalated to an absurd consequence, killer last word "poodle".
-See `CANDIDATES.md` for the 30 candidates and sliced head-to-head gate.
+v4 (v3 ex-poodle fell to 325/2554, below v2 Greg's 88/2056 peak:
+absurdity without universal recognition): a universal chairdrobe
+confession, personified winner, narrator demoted, killer last word
+"floor". See `CANDIDATES.md` for the 25 candidates and sliced
+head-to-head gate vs v3 and v2.
