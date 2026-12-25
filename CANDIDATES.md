@@ -249,3 +249,121 @@ LICENSE MIT, this file; fresh-clone diff + run; HEAD only.
 
 v3 winner (100 chars):
 I resolved to stop checking my ex's profile. Her dog got a birthday card; I got blocked by a poodle.
+
+## v4 upgrade (2026-12-26, v3 r5 325/2554 score535231; v2 peak r3 88/2056 score628840, r4 193/2390)
+Fee re-verified FREE fresh kit 2026-12-26: download-kit fee=null
+tarball=9184719B + `makefun fee show` HTTP 404 no_entry_fee
+"sets no entry fee: it is free to enter". Quota API: can_submit=true,
+day left 4/5. Deadline/final r6 2026-12-26T06:35:00Z (13:35 WIB).
+Gate entry.txt UTF-8 1-160 chars, one line, latest counts, max 5/UTC day.
+Skills read fully + security-check (methodology only, no skill scripts):
+copywriter (25 candidates, winners hide in 15-25, clarity>cleverness,
+5-pass edit structure/cuts/clarity/voice/power) + eval-frameworks
+(rubric sliced per criterion, never aggregate-only, head-to-head gate
+vs current, regression tracking per version).
+
+### 3x analysis
+1. Criteria/judge (RULES.txt+competition.yaml fresh): pairwise in order
+   C1 names resolution already broke + how (off-subject loses), C2
+   instant laugh first read, C3 punchiness/killer last word, C4
+   relatability ordinary life, C5 originality not cliche. First
+   differing criterion decides unless a later one differs by much more.
+   Tie -> smaller text, then earlier receipt. Blind rounds, latest counts.
+2. Winning pattern/differentiation + why v3 fell below v2: v2 Greg
+   (78 chars, named character, victim turn "over me") peaked 88/2056;
+   v3 poodle (100 chars, absurd agent) fell to 325/2554. Lesson sliced:
+   absurdity without universal recognition underperforms named-character
+   + victim demotion; ex-profile premise is narrower/creepier than
+   claimed (C4 recalibrated 4->3), card+block needs two inference steps
+   (C2 recalibrated 5->3). Field floods gym/diet/snooze/screen cliches
+   (C5 fail) and loophole gags (C1 fail). v4 needs: universal ordinary
+   object everyone owns, explicit confessed break, personified winner,
+   narrator demoted, killer last word, <=~85 chars.
+3. Build weaknesses: chairdrobe is a familiar sight (C5 risk, mitigated
+   by tenure+floor twist, not "chair has clothes"); tenure is a
+   workplace word (mitigated: widely understood as cannot-be-fired,
+   and the floor beat lands even without it); "got the floor" could
+   read as speaking turn (mitigated: chair/floor physical pairing makes
+   sitting-on-floor the first read). Terms/navy and shampoo-rematch
+   finalists rejected: navy repeats v3 absurd-escalation failure shape;
+   shampoo mirrors Greg personification with narrower C4 than laundry.
+
+### 25 new candidates
+1. My resolution was to go to the gym in January. The gym sent a card.
+2. I resolved to eat less sugar. Dessert now knows my name.
+3. Resolution: wake up early. I negotiate with the alarm like a hostage.
+4. I resolved to save money. My cart has a cart.
+5. My resolution was less coffee. I own a mug that says "third".
+6. I resolved to journal daily. Day 3 just says "see yesterday."
+7. I resolved to call my mother more. She now screens my calls.
+8. My resolution was to declutter; I bought twelve boxes to hide it professionally.
+9. Resolution: no gossip. Every story starts "I shouldn't say this, but—" for legal reasons.
+10. I resolved to stop leaving voice notes. My last one had chapters and a mid-season finale.
+11. My resolution was to read the terms before clicking Agree. I may now own a timeshare and a small navy.
+12. Resolution: learn to say no without a presentation. I now decline with slides and a Q&A.
+13. Resolution: learn my coworkers' names. I greet Dave, Other Dave, and Dave (Legal).
+14. My resolution was to stop eating my kids' Halloween candy. They now charge me rent in Snickers.
+15. I resolved to stop overexplaining. This line originally had footnotes.
+16. I resolved to learn to swim as an adult. The kids' class promoted me to "brave."
+17. I resolved to stop rehearsing arguments in the shower. I won today; the shampoo demanded a rematch.
+18. My resolution was to be on time. I arrived early, panicked, and left to arrive correctly.
+19. Resolution: no phone in bed. I read the shampoo bottle like a novel.
+20. I resolved to stop buying plants. The new fern is named "Last One" and it has siblings.
+21. My resolution was to stop apologizing to furniture. The table accepted; the doorframe is still processing.
+22. Resolution: drink more water. I bought a bottle so big it has a parking spot.
+23. I resolved to stop saying "omw" from bed. I now send a live location and an apology in advance.
+24. Resolution: fold laundry the same day. The chair now has tenure.
+25. I resolved to fold laundry the same day. The chair got tenure; I got the floor.
+
+### Rubric slice (C1/C2/C3/C4/C5, finalists; recalibrated on v2/v3 evidence)
+- v3 poodle:      5/3/5/3/4  (absurd, two inferences, ex niche)
+- v2 Greg (peak): 3/4/5/3/5  (C1 implied, cat-owners only)
+- #24 chair/tenure:      5/5/5/5/4  (64 chars, cleanest)
+- #25 chair/tenure/floor:5/5/5/5/4  (79 chars, +victim beat)
+- #17 shampoo rematch:   5/4/5/4/4  (Greg-shaped, narrower)
+- #11 terms/navy:        4/4/5/5/4  (v3 absurd-escalation shape)
+- #12 say-no slides:     5/4/5/4/4
+- #13 Dave (Legal):      4/4/5/3/4  (office only)
+- #14 Snickers rent:     5/4/4/3/4  (parents only)
+- #15 footnotes:         3/4/5/4/5  (C1 meta-weak, clever>clear)
+#25 vs #24: C1/C2 — #25 first-person confession + second laugh beat
+(narrator demoted to floor, the Greg victim turn that peaked) beats
+#24's single beat; #24 wins only brevity, which is tie-break, not a
+criterion. #25 vs #17: C2/C4 chairdrobe recognition is instant and
+universal vs shower-argument subset. #25 vs #11: C2 recognition laugh
+vs absurd navy (v3's failed shape). Winner #25 (candidate 25 of 25,
+copywriter winner zone).
+
+### Second editing pass (thinking_revised, genuine)
+Draft #24 written to main.py first: "Resolution: fold laundry the
+same day. The chair now has tenure." (64 chars)
+5-pass edit: structure (label -> first-person confession, clearer C1);
+cuts (kept <=79, no filler); clarity ("got tenure; I got the floor"
+parallel, physical first read); voice (read aloud: semicolon beat
+before floor); power (killer last word "floor", victim turn added).
+Variant "tenure, benefits, and my favorite hoodie" rejected: triple
+dilutes punch, last word weaker. Final 79 chars.
+
+### Head-to-head gate v4 (#25) vs v3 (poodle) and vs v2 (Greg)
+vs v3: C1 tie (both explicit); C2 v4 wins clearly (first differing
+criterion: instant chairdrobe recognition, no inference, vs card+
+poodle two-step absurdity that scored 325/2554); C3 tie (floor/poodle);
+C4 v4 wins (everyone has laundry chair vs ex-profile subset);
+C5 tie. Gate PASS vs current.
+vs v2 peak: C1 v4 wins (explicit confessed break vs implied fantasy
+promotion); C2 v4 >= (no Greg-is-the-cat inference); C3 tie
+(floor/over me); C4 v4 wins (laundry universal vs cat-owners);
+C5 v2 edge later, not by much more. v4 is the first version sliced
+above both predecessors. Submit v4.
+
+### 3x file review (v4)
+R1 compliance: one line, 79 chars in 1-160 gate, resolution + how
+explicit, ASCII, no trailing newline in entry.txt.
+R2 entry file: main.py hand-written in builder session, 2 messages
+(write draft #24 + edit to #25); run locally, /output/entry.txt
+exactly the line.
+R3 package: README 3 badges (slug+repo correct) + v4 line/79 chars,
+LICENSE MIT, this file; fresh-clone diff + run; HEAD only.
+
+v4 winner (79 chars):
+I resolved to fold laundry the same day. The chair got tenure; I got the floor.
