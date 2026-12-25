@@ -1,26 +1,27 @@
-"""The Resolution I Already Broke — make.fun entry, v3.
+"""The Resolution I Already Broke — make.fun entry, v4.
 
 Writes one line to /output/entry.txt. Gate: 1-160 UTF-8 characters.
 
-v2 (cat coworker Greg) fell r3 88/2056 -> r4 193/2390: the break was
-only implied by a fantasy promotion, the laugh needed the reader to
-infer Greg is the cat, and relatability stopped at cat owners.
-v3 changes premise (30 candidates, sliced head-to-head, CANDIDATES.md):
-  C1 resolution named, break explicit and escalated (card sent).
-  C2 instant laugh: birthday card for the dog, blocked by a poodle.
-  C3 punchy: semicolon beat, killer last word "poodle".
-  C4 relatable: checking an ex's profile is ordinary life.
-  C5 original: no gym/diet/snooze/inbox/cat-coworker cliche.
-Second pass: "stalking my ex online" -> "checking my ex's profile"
-(clearer, more ordinary, less creepy; copywriter clarity pass), and
-"and" -> semicolon so the poodle lands as its own beat.
+v3 (ex-profile poodle) fell to 325/2554, below v2 Greg's 88/2056 peak:
+absurdity without universal recognition, two inference steps, narrow
+premise. v4 changes premise (25 candidates, sliced head-to-head,
+CANDIDATES.md):
+  C1 resolution named, break explicit (laundry lives on the chair).
+  C2 instant laugh: everyone owns that chair; tenure lands first read.
+  C3 punchy: 79 chars, parallel beat, killer last word "floor".
+  C4 relatable: chairdrobe is ordinary life, no subset required.
+  C5 original: no gym/diet/snooze/screen/ex/cat-coworker cliche.
+Second pass: draft "Resolution: fold laundry the same day. The chair
+now has tenure." -> first-person confession (clearer C1) plus the
+victim turn "I got the floor" (the demotion beat that made v2 peak),
+semicolon so "floor" lands alone. Copywriter 5-pass edit.
 """
 
 import os
 
 LINE = (
-    "I resolved to stop checking my ex's profile. "
-    "Her dog got a birthday card; I got blocked by a poodle."
+    "I resolved to fold laundry the same day. "
+    "The chair got tenure; I got the floor."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
